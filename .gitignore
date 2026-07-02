@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+logs/
+
+# Data
+data/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Environment
+.env
+
+# Frontend
+frontend/node_modules/
